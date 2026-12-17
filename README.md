@@ -1,121 +1,202 @@
+
 <!--
-AHMAD IMRAN | GITHUB PROFILE README
-PURE BLACK / MINIMALIST / AI ENGINEER
+ GitHub Profile README
+ Ahmad Imran | AI/ML Engineer
 -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=35&duration=3000&pause=1500&color=FFFFFF&center=true&vCenter=true&width=900&height=80&lines=AHMAD+IMRAN" />
 
-<br/>
 
-AI / ML ENGINEER · DEEP LEARNING · GENERATIVE AI
 
-Building intelligent systems. Exploring what's possible.
 
-<br/>
-
-![GitHub](https://img.shields.io/badge/GITHUB-FFFFFF?style=flat-square&logo=github&logoColor=000000) ![LinkedIn](https://img.shields.io/badge/LINKEDIN-FFFFFF?style=flat-square&logo=linkedin&logoColor=000000) ![Email](https://img.shields.io/badge/EMAIL-FFFFFF?style=flat-square&logo=gmail&logoColor=000000)
-
-<br/>
-
-LAHORE, PAKISTAN · ALWAYS LEARNING · ALWAYS BUILDING
-
-</div>
-
-01 / ABOUT
-
-I'm Ahmad Imran, an AI/ML Engineer passionate about building intelligent technology and exploring the possibilities of artificial intelligence.
-
-My interests lie at the intersection of machine learning, deep learning, generative AI, and software engineering.
-
-I enjoy experimenting with models, understanding the science behind intelligent systems, and turning ideas into working applications.
-
-Currently exploring:
-
-Machine Learning & Deep Learning
-Large Language Models & Generative AI
-Retrieval-Augmented Generation (RAG)
-AI Agents & Intelligent Automation
-Full-Stack Application Development
-"The future isn't just something we predict. It's something we build."
-02 / AI & MACHINE LEARNING
-
-CORE TECHNOLOGIES
-
-Domain	Technologies
-Programming	Python
-Data Science	NumPy, Pandas, Matplotlib
-Machine Learning	Scikit-learn, XGBoost
-Deep Learning	PyTorch, TensorFlow, Keras
-Computer Vision	CNNs, Image Processing
-NLP	Natural Language Processing
-
-GENERATIVE AI
-
-Large Language Models (LLMs)
-OpenAI & Gemini
-Hugging Face
-LangChain
-Retrieval-Augmented Generation
-AI Agents
-Prompt Engineering
-03 / SOFTWARE ENGINEERING
-
-FRONTEND
-
-!Frontend
-
-BACKEND & DATABASE
-
-!Backend
-
-DEVELOPMENT TOOLS
-
-!Tools
-
-04 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-ai&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=I'm+Ahmad+Imran;AI%2FML+Engineer;Deep+Learning+Enthusiast;Generative+AI+Explorer;Full+Stack+Developer;Building+Intelligent+Solutions" alt="Typing SVG"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-ai&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=999999" />
+# Ahmad Imran
 
-<br/><br/>
+**AI/ML Engineer | Deep Learning | Generative AI | Full-Stack Developer**
 
-<img width="95%" src="https://streak-stats.demolab.com?user=ahmadimran-ai&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&dates=666666" />
-
-</div>
-
-05 / CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ahmadimran-ai/ahmadimran-ai/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-</div>
-
-06 / LET'S CONNECT
-
-<div align="center">
-
-Interested in AI, machine learning, or building something meaningful?
-
-I'm always open to connecting with developers, researchers, and people who love technology.
+Lahore, Pakistan 🇵🇰
 
 <br/>
 
-![GitHub](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000) ![LinkedIn](https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000) ![Email](https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000)
+<a href="https://github.com/ahmadimran-ai">
+<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/>
+</a>
 
 <br/><br/>
 
-BUILDING INTELLIGENCE. CREATING IMPACT.
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-333333?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-333333?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/MINDSET-NEVER_STOP_LEARNING-333333?style=flat-square&labelColor=000000"/>
+
+</div>
+
+---
+
+## 👨‍💻 WHO AM I?
+
+Hey! I'm **Ahmad Imran**, an AI/ML Engineer and Full-Stack Developer passionate about building intelligent applications and exploring the future of technology.
+
+I enjoy combining artificial intelligence, machine learning, and modern web development to turn ideas into practical digital solutions.
+
+My interests revolve around intelligent systems, neural networks, Generative AI, and creating applications that solve real-world problems.
+
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🧠 Learning and experimenting with Deep Learning architectures.
+- ✨ Exploring Generative AI, LLMs, RAG, and AI Agents.
+- 🌐 Developing modern and responsive web applications.
+- 🐍 Building with Python and the AI ecosystem.
+- ⚡ Turning complex problems into practical solutions.
+
+> "Think intelligently. Build relentlessly. Never stop experimenting."
+
+---
+
+## 🧠 THE AI LAB
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-222222?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DEEP_LEARNING-444444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-555555?style=for-the-badge"/>
+
+</div>
+
+### 🐍 Programming & Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+<img src="https://img.shields.io/badge/NumPy-333333?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-333333?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-333333?style=for-the-badge"/>
+</p>
+
+### ⚙️ Machine Learning
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-333333?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Feature_Engineering-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Model_Training-333333?style=for-the-badge"/>
+</p>
+
+### 🧬 Deep Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,keras&theme=dark"/>
+<img src="https://img.shields.io/badge/CNN_&_RNN-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Neural_Networks-333333?style=for-the-badge"/>
+</p>
+
+### 🤖 Generative AI & LLM Engineering
+
+<p>
+<img src="https://img.shields.io/badge/OpenAI-333333?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-333333?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-333333?style=for-the-badge&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-333333?style=for-the-badge"/>
+</p>
+
+### 🔬 Research Interests
+
+- Natural Language Processing (NLP)
+- Computer Vision
+- Neural Network Architectures
+- Fine-Tuning & Model Optimization
+- Retrieval-Augmented Generation (RAG)
+- Intelligent Automation
+
+---
+
+## 🌐 THE WEB DEVELOPMENT ZONE
+
+### 🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark"/>
+</p>
+
+### ⚙️ Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,flask,nodejs&theme=dark"/>
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark"/>
+</p>
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-ai&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-io&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-ai&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-io&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ahmadimran-ai&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=ahmadimran-io&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888"/>
+
+</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ahmadimran-ai/ahmadimran-ai/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🤝 CONNECT WITH ME
+
+<div align="center">
+
+**Have an interesting idea? Let's build something intelligent together.**
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:111111&height=100&section=footer" />
+<a href="https://github.com/ahmadimran-ai">
+<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/>
+</a>
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000"/>
+</a>
+
+<br/><br/>
+
+### Building Intelligence. Creating Impact.
+
+⭐ If you like my work, consider starring my repositories!
+
+<br/>
+
 
 </div>
