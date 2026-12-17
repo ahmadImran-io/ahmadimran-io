@@ -134,9 +134,9 @@ Intelligent Automation
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-ai&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-io&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-ai&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-io&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC"/>
 
 <br/><br/>
 
