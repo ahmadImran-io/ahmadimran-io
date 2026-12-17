@@ -144,15 +144,15 @@ My interests revolve around intelligent systems, neural networks, Generative AI,
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-ai&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-io&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadimran-io&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-ai&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-io&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadimran-io&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=CCCCCC"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ahmadimran-ai&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=ahmadimran-io&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888"/>
 <img width="75%" src="https://streak-stats.demolab.com?user=ahmadimran-io&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=CCCCCC&dates=888888"/>
 
 </div>
@@ -177,16 +177,16 @@ My interests revolve around intelligent systems, neural networks, Generative AI,
 
 <br/>
 
-<a href="https://github.com/ahmadimran-ai">
+<a href="https://github.com/ahmadimran-io">
 <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/ahmad-imran-6644a340a/">
 <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/>
 </a>
 <a href="YOUR_PORTFOLIO_URL">
 <img src="https://img.shields.io/badge/Portfolio-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:ahmad.imra.2904@gmail.com">
 <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000"/>
 </a>
 
